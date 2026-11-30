@@ -17,4 +17,4 @@ The app needs Android 10 or later.
 The app works completely offline: no internet permission, no accounts, no adverts. Recordings stay
 on your phone unless you share them.
 
-*Guide last updated: 29 November 2026 (24 pages).*
+*Guide last updated: 30 November 2026 (27 pages).*
